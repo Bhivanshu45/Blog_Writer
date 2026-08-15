@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+myenv/
+venv/
+.venv/
+myenv
+
+__pycache__/
+*.pyc
+
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
